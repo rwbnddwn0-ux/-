@@ -1,0 +1,6 @@
+{
+  "name": "Ynon News",
+  "description": "מערכת אגרגציית חדשות מקצועית ועדכנית בזמן אמת המופעלת על ידי מנוע חכם וסריקה רציפה כל 10 שניות.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
